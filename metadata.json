@@ -1,0 +1,6 @@
+{
+  "name": "القيادة كنعان",
+  "description": "منصة استضافة وتدارك بوتات تيليجرام المتقدمة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
